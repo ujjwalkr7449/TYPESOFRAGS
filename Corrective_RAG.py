@@ -1,0 +1,1 @@
+docs = retriever.invoke(question)
