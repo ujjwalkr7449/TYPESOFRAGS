@@ -7,3 +7,6 @@ agent = create_agent(
     llm=groq_llm,
     tools=tools
 )
+response = agent.invoke({
+    "input": question
+})
